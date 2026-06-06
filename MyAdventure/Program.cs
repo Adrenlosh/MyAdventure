@@ -222,6 +222,7 @@ namespace MyAdventure
         {
             Console.Clear();
             Console.WriteLine($"游戏结束 分数: {score}");
+            Console.WriteLine("按任意键继续");
             Console.ReadKey();
             Main();
         }
